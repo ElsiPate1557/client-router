@@ -33,10 +33,10 @@ The project focuses on creating multiple pages and connecting them using React R
 
 ## Learning Outcomes
 
-- Understanding Client-Side Routing in React
-- Creating multiple pages using React Router DOM
-- Working with Routes and Link components
-- Building reusable React components
+- Learned how to implement Client-Side Routing using React Router DOM.
+- Understood how to create & connect multiple page in React.
+- Gained experience using Routes and Link components.
+- Learned Colour theories and improved my skills in designing.
 
 ## Author
 
