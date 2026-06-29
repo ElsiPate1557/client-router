@@ -41,3 +41,5 @@ The project focuses on creating multiple pages and connecting them using React R
 ## Author
 
 Elsi C Pate
+
+BTech Computer Science
